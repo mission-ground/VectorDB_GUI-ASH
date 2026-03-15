@@ -1,0 +1,5 @@
+﻿__pycache__/
+.venv/
+*.pyc
+data/*/index.faiss
+data/*/embeddings.npy

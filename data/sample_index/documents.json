@@ -1,0 +1,64 @@
+﻿{
+  "documents": [
+    {
+      "document_id": "chunk-001",
+      "text": "Vector databases store dense embeddings and make nearest-neighbor search practical for retrieval-augmented generation workflows.",
+      "metadata": {
+        "source": "rag_foundations.md",
+        "page": 1,
+        "document_id": "chunk-001",
+        "section": "intro"
+      }
+    },
+    {
+      "document_id": "chunk-002",
+      "text": "A retrieval debugging session usually starts by verifying chunk text, metadata quality, and whether the query embedding matches the document domain.",
+      "metadata": {
+        "source": "debugging_playbook.md",
+        "page": 2,
+        "document_id": "chunk-002",
+        "section": "workflow"
+      }
+    },
+    {
+      "document_id": "chunk-003",
+      "text": "Cosine similarity search is often implemented by normalizing embeddings and using an inner-product FAISS index such as IndexFlatIP.",
+      "metadata": {
+        "source": "faiss_notes.md",
+        "page": 3,
+        "document_id": "chunk-003",
+        "section": "similarity"
+      }
+    },
+    {
+      "document_id": "chunk-004",
+      "text": "High-quality metadata like source path, page number, chunk id, and tags makes it much easier to trace why a RAG answer cited a specific passage.",
+      "metadata": {
+        "source": "metadata_best_practices.md",
+        "page": 1,
+        "document_id": "chunk-004",
+        "section": "metadata"
+      }
+    },
+    {
+      "document_id": "chunk-005",
+      "text": "When search quality looks poor, compare the top ranked chunks with the expected answer and inspect whether the embedding model understands your technical vocabulary.",
+      "metadata": {
+        "source": "retrieval_eval.md",
+        "page": 4,
+        "document_id": "chunk-005",
+        "section": "evaluation"
+      }
+    },
+    {
+      "document_id": "chunk-006",
+      "text": "A local explorer GUI is useful because developers can test queries, inspect vector collections, and spot broken metadata without writing one-off scripts.",
+      "metadata": {
+        "source": "developer_tooling.md",
+        "page": 2,
+        "document_id": "chunk-006",
+        "section": "tooling"
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+﻿streamlit>=1.33.0
+faiss-cpu>=1.8.0
+chromadb>=0.5.0
+pandas>=2.2.0
+numpy>=1.26.0
+sentence-transformers>=2.6.0
